@@ -8,7 +8,7 @@ const app = express();
 const PORT = process.env.PORT || 3000;
 
 const corsConfig = {
-    origin: ['http://localhost:3000', 'https://midominio.com'], 
+    origin: ['http://localhost:3000', 'https://perfumes2025.vercel.app'], 
     methods: ['GET', 'POST', 'PUT', 'DELETE'],                  
     allowedHeaders: ['Content-Type', 'Authorization'],         
     exposedHeaders: ['Content-Length'],                         
@@ -34,5 +34,5 @@ app.use((req, res, next) => {
 });
 
 app.listen(PORT, () => {
-    console.log(`Servidor corriendo en http://localhost:${PORT}`)
+    console.log(`Servidor corriendo en http://perfumes2025.vercel.app:${PORT}`)
 })
