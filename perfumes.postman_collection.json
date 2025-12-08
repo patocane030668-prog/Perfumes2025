@@ -63,7 +63,7 @@
         "header": [
           {
             "key": "Authorization",
-            "value": "Bearer {{token}}"
+            "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjEyMyIsImVtYWlsIjoidGVzdEBnbWFpbC5jb20iLCJpYXQiOjE3NjUxNTgwNjAsImV4cCI6MTc2NTE2MTY2MH0.v03npIxbGj5bVoGl8SyMCC92ljSDYy_0ZCuqrs5k2Mw"
           },
           {
             "key": "Content-Type",
@@ -103,7 +103,7 @@
         "header": [
           {
             "key": "Authorization",
-            "value": "Bearer {{token}}"
+            "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjEyMyIsImVtYWlsIjoidGVzdEBnbWFpbC5jb20iLCJpYXQiOjE3NjUxNTgwNjAsImV4cCI6MTc2NTE2MTY2MH0.v03npIxbGj5bVoGl8SyMCC92ljSDYy_0ZCuqrs5k2Mw"
           }
         ],
         "url": "http://perfumes2025.vercel.app/api/products/{{product_id}}"
